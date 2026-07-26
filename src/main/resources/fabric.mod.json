@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "gosmp-sync",
+  "version": "1.0.2",
+  "name": "GoSMP Sync",
+  "description": "Automatically syncs GoSMP server mods. No prompts, never removes your mods.",
+  "authors": ["GoSMP"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.gosmp.sync.GoSmpSync"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14",
+    "fabric-api": "*",
+    "minecraft": "*"
+  }
+}

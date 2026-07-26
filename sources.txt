@@ -1,0 +1,3 @@
+src/main/java/net/gosmp/sync/GoSmpSync.java
+src/main/java/net/gosmp/sync/ModpackSyncer.java
+src/main/java/net/gosmp/sync/SyncOverlay.java
